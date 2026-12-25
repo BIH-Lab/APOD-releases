@@ -1,4 +1,4 @@
-# APOD 배경화면
+# Astro Wallpaper_BIH.ver (APOD)
 
 NASA가 매일 고르는 오늘의 천문 사진(APOD)을 휴대폰 배경에 넣고, 오늘 밤 구름과 달을 위젯으로 보여 주는 안드로이드 앱입니다.
 
@@ -8,7 +8,7 @@ NASA가 매일 고르는 오늘의 천문 사진(APOD)을 휴대폰 배경에 �
 
 NASA와 관계없는 비공식 앱입니다. 천문 사진의 저작권은 각 촬영자에게 있습니다.
 
-## APOD Wallpaper
+## English
 
 An Android app that sets NASA's Astronomy Picture of the Day (APOD) as your wallpaper and shows tonight's clouds and Moon in a widget.
 
