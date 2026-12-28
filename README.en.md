@@ -2,13 +2,13 @@
 
 [한국어](README.md)
 
-An Android app that sets NASA's **Astronomy Picture of the Day (APOD)** as your wallpaper and shows **tonight's clouds and Moon** in a widget. No ads and no account.
+An Android app that sets NASA's **Astronomy Picture of the Day (APOD)** as your wallpaper and shows **tonight's clouds and Moon** in a widget. It also has a day and night sky forecast and today's Sun. No ads and no account.
 
 **[Download the app (Astro-Wallpaper.apk)](https://github.com/BIH-Lab/APOD-releases/releases/latest/download/Astro-Wallpaper.apk)** · Android 10 or later · about 4 MB
 
-![From left: lock screen, Home, Night sky and Sun](images/screens-en.png)
+![From left: lock screen, Home, Sky and Sun](images/screens-en.png)
 
-From left: lock screen, Home, Night sky and Sun. The screens on this page were drawn on a PC as examples, so your phone may look slightly different.
+From left: lock screen, Home, Sky and Sun. The screens on this page were drawn on a PC as examples, so your phone may look slightly different.
 
 ## Install
 
@@ -43,27 +43,36 @@ Today's photo with its title and description.
 - **Round arrow, top right:** check for a new photo and weather now.
 - **Sliders, top right:** open Settings.
 
-On days when NASA posts a video, the most recent photo stays as your wallpaper.
+- **NASA APOD:** opens the original page.
+- **Clouds tonight:** opens the Sky screen.
 
-### Night sky
+On days when NASA posts a video, a still from it becomes your wallpaper, and the lock screen shows "Today’s Movie" with the title of the video. If there is no suitable still, the previous photo stays. **Watch at NASA** on Home opens the page with the video.
 
-Hour-by-hour data to help you decide whether to go stargazing. It shows the numbers only, with no good or bad rating.
+### Sky
+
+The next 24 hours, day and night, in one continuous chart, to help you decide whether to observe the stars or the Sun. It shows the numbers only, with no good or bad rating.
 
 | Item | How to read it |
 |---|---|
-| Dark & Moon | Black is full darkness, and the raised shape is the height of the Moon |
-| Clouds by layer | Deep blue is clear. The brighter the cell, the more cloud |
-| Total cloud by model | Forecasts from several countries. If they disagree, the forecast is less certain |
+| Clouds | Average cloud for the day, evening, midnight and dawn. The small numbers below are the range between forecast models |
+| Height of the Sun and Moon | A blue background is day and black is dark night. The yellow shape is the Sun and the gray shape is the Moon |
+| Cloud height | Height is above sea level, and brighter means more cloud. The height within each layer is estimated from humidity |
+| Total cloud, spread of models | Forecasts from several countries. The wider the gray band, the less certain the forecast |
+| Direct sunlight | How strong the light coming straight from the Sun is. Useful for observing the Sun |
 | Seeing | How steady and sharp stars look. Smaller is better |
 | Transparency | How clear the air is. Smaller is better |
 | Dew point | When it is close to the temperature, dew forms easily on lenses |
 | Jet stream | The stronger it is, the more stars shimmer |
 
-Tap the chart to see the values for that hour.
+- **Tap the chart** to see the values for that hour on the left.
+- **Tap ECMWF, ICON, GFS or JMA** at the top to switch forecasts. JMA covers only the area around Japan, Korea and Taiwan.
+- **Scroll down** for rise and set times of the Sun and Moon, dark hours, Moon age and hourly numbers.
 
 ### Sun
 
-Five recent views from NASA's Solar Dynamics Observatory (sunspots, corona, coronal holes, prominences and magnetic field), with sunspot regions, the strongest flare in 24 hours and the Kp index. A Kp of 5 or more means a geomagnetic storm.
+Five recent views from NASA's Solar Dynamics Observatory (sunspots, corona, coronal holes, prominences and magnetic field), with sunspot regions, the strongest flare in 24 hours, the Kp index and daytime cloud. A Kp of 5 or more means a geomagnetic storm.
+
+**Never look at the Sun with the naked eye or a telescope without a solar filter.**
 
 ### Widget
 
@@ -94,18 +103,19 @@ Choose **Don't change** in Settings first, then use **Choose another wallpaper**
 **I'm travelling, but the weather is still for home.**
 Open the app once and it switches to where you are. The app does not check your location while it is closed.
 
-**The night sky screen is empty.**
+**The Sky screen is empty.**
 Allow location or enter a place. If you have allowed it, check that location is turned on for your phone, then tap **Load weather again**.
 
 ## Location and privacy
 
 - Location is optional. If you allow it, the app checks your approximate location (about 1 km) only while you are using it.
 - It is sent to the weather services Open-Meteo and 7Timer to get the forecast, never to the developer.
+- Tapping the Windy or meteoblue button also passes the same location to that site.
 - See the [privacy policy](https://bih-lab.github.io/APOD-releases/privacy.html#en) for details.
 
 ## Feedback
 
-This is the first public version and has not been tested on many phones yet. If something looks wrong, please open an [issue](https://github.com/BIH-Lab/APOD-releases/issues) and include your phone model. An email address is in the privacy policy.
+The app has not been tested on many phones yet. If something looks wrong, please open an [issue](https://github.com/BIH-Lab/APOD-releases/issues) and include your phone model. An email address is in the privacy policy.
 
 ## Credits
 
